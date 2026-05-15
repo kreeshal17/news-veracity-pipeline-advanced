@@ -1,0 +1,12 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+!.gitkeep
+
+# Keep generated report assets and paper deliverables, but exclude oversized local checkpoints.
+models/distilbert/

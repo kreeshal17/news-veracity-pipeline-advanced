@@ -1,0 +1,10 @@
+{
+  "model_type": "tfidf_ensemble",
+  "path": "models/tfidf_ensemble.pkl",
+  "test_f1": 0.9443,
+  "test_accuracy": 0.944,
+  "label_map": {
+    "0": "FAKE",
+    "1": "REAL"
+  }
+}

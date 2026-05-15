@@ -1,0 +1,68 @@
+{
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "models": {
+    "tfidf_lr": {
+      "model_name": "TF-IDF + Logistic Regression",
+      "save_path": "models/tfidf_lr.pkl",
+      "cv_accuracy_mean": 0.9269909324735052,
+      "cv_accuracy_std": 0.007268222152671972,
+      "accuracy": 0.9376479873717443,
+      "precision": 0.9468599033816425,
+      "recall": 0.9274447949526814,
+      "f1_score": 0.9370517928286852,
+      "roc_auc": 0.9835643199226557,
+      "confusion_matrix": [
+        [
+          600,
+          33
+        ],
+        [
+          46,
+          588
+        ]
+      ],
+      "inference_time_ms": 2.364988125191303,
+      "hybrid_evaluation": null
+    },
+    "tfidf_ensemble": {
+      "model_name": "TF-IDF + Voting Ensemble",
+      "save_path": "models/tfidf_ensemble.pkl",
+      "cv_accuracy_mean": 0.9370545823427591,
+      "cv_accuracy_std": 0.0042260701131594846,
+      "accuracy": 0.9439621152328335,
+      "precision": 0.9391575663026521,
+      "recall": 0.9495268138801262,
+      "f1_score": 0.9443137254901961,
+      "roc_auc": 0.9862006069938851,
+      "confusion_matrix": [
+        [
+          594,
+          39
+        ],
+        [
+          32,
+          602
+        ]
+      ],
+      "inference_time_ms": 2.5448787502682535,
+      "hybrid_evaluation": null
+    },
+    "distilbert": {
+      "model_name": "DistilBERT",
+      "save_path": "models/distilbert",
+      "cv_accuracy_mean": null,
+      "cv_accuracy_std": null,
+      "accuracy": null,
+      "precision": null,
+      "recall": null,
+      "f1_score": null,
+      "roc_auc": null,
+      "confusion_matrix": null,
+      "inference_time_ms": null,
+      "hybrid_evaluation": null
+    }
+  }
+}
